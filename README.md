@@ -269,10 +269,10 @@ Thank you in advance for your contribution 🙌
                     <td align="center"><a href="../../discussions?discussions_q=category%3AExams+label%3A&quot;july+14th+2026&quot;"> July 14th </a></td>
                 </tr>
                 <tr>
-                    <td align="center"> September ?? </td>
+                    <td align="center"><a href="../../discussions?discussions_q=category%3AExams+label%3A&quot;september+8th+2026&quot;"> September 8th </a></td>
                 </tr>
-                <tr>
-                    <td align="center"> November ?? </td>
+                 <tr>
+                    <td align="center"><a href="../../discussions?discussions_q=category%3AExams+label%3A&quot;october+30th+2026&quot;"> October 30th </a></td>
                 </tr>
             </table>
         </td>
